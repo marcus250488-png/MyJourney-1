@@ -1,0 +1,6 @@
+{
+  "appId": "com.myjourney.app",
+  "appName": "MyJourney",
+  "webDir": "dist",
+  "version": "1.0.1"
+}
